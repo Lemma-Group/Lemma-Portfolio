@@ -16,6 +16,16 @@ html[data-theme="light"] {
   animation-duration: 0.35s;
 }
 
+/* Scrollbar disembunyikan agar tidak muncul tiba-tiba (layout shift) saat load; scroll tetap berfungsi. */
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
 body {
   background: var(--bg);
   color: var(--fg);
