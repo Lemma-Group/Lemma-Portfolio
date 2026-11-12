@@ -206,7 +206,7 @@ export default function Footer() {
             <ul className="mt-6 flex flex-col gap-3">
               <li>
                 <Link
-                  href="/nataku"
+                  href="https://nataku.dilemma-makna.com"
                   className="group flex items-center justify-between text-sm text-fg-muted hover:text-fg"
                 >
                   <span>NATA</span>

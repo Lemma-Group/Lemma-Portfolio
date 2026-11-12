@@ -49,7 +49,7 @@ export default function MegaMenu({ menu, onNavigate }: { menu: MenuKey; onNaviga
   } else if (menu === "products") {
     all = { href: "/#products", label: t.nav.products };
     list = t.products.items.map((p) => (
-      <Link key={p.name} href="/nataku" onClick={onNavigate} className={row}>
+      <Link key={p.name} href="https://nataku.dilemma-makna.com" onClick={onNavigate} className={row}>
         <span className="mono w-5 shrink-0 text-accent">01</span>
         <span>
           <span className="flex items-center gap-2 text-[15px] font-medium leading-tight">

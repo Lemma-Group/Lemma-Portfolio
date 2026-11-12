@@ -68,7 +68,7 @@ export default function Products() {
                   <Button
                     id="product-nata"
                     variant="primary"
-                    href="/nataku"
+                    href="https://nataku.dilemma-makna.com"
                   >
                     {it.cta}
                   </Button>
